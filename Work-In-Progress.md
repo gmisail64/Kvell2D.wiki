@@ -1,5 +1,5 @@
 ##WIP
 
-*Sound
-*Physics
-*Everything other than Input and Graphics
+* Sound
+* Physics
+* Everything other than Input and Graphics
