@@ -60,3 +60,4 @@ What exactly does this do? First, it initializes a variable called **graphic**. 
 add(graphic);
 ```
 Done. If we build our application, we should see our image! 
+
