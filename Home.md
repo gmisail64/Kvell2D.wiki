@@ -22,6 +22,7 @@ git clone --recursive https://github.com/KTXSoftware/Empty.git
 We now need to download the Kvell2D library. We can do this, by either cloning the repository, or by [downloading the project here.](https://github.com/gmisail64/Kvell2D/archive/master.zip)
 
 Drag this folder (rename it as kvell2D) into your source folder. You are now ready to start programming!
+(In later versions, the library will be uploaded to haxelib.)
 
   
 
