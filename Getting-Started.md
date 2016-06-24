@@ -52,10 +52,10 @@ If we build this application, ```node Kha/make <platform> --run```, you will see
 To do this, we will first need to open up our GameState class. In the ```begin```, before super.begin(), we can draw our graphic. Let's create the graphic.
 
 ```
-var graphic = Kvell2D.graphics.create(0, 0, Assets.images.image);
+var graphic = new Graphic(0, 0, Assets.images.image);
 ```
 
-What exactly does this do? First, it initializes a variable called **graphic**. It is assigned to the value of **Kvell2D.graphics.create(0, 0, Assets.images.image)**. This function creates our graphic. (Make sure to import kha.Assets) The first argument, 0, is the x coordinate. The next argument, 0, is the y coordinate. Assets.images.image is our image. The final 'image' part of Assets.images.**image** is the name of the image. For example, **spaceship**.png would be Assets.images.**spaceship**. How can we draw this? Easy. Below that line, add:
+What exactly does this do? First, it initializes a variable called **graphic**. This is assigned to a new Graphic. (Make sure to import kha.Assets and kvell2D.Graphic) The first argument, 0, is the x coordinate. The next argument, 0, is the y coordinate. Assets.images.image is our image. The final 'image' part of Assets.images.**image** is the name of the image. For example, **spaceship**.png would be Assets.images.**spaceship**. How can we draw this? Easy. Below that line, add:
 ```
 add(graphic);
 ```
