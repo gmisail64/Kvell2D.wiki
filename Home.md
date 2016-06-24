@@ -19,7 +19,7 @@ Next, we will need to install the base Kha project, which Kvell2D is based off o
 git clone --recursive https://github.com/KTXSoftware/Empty.git
 ```
 
-We now need to download the Kvell2D library. 
+We now need to download the Kvell2D library. We can do this, by either cloning the repository, or [downloading the project here.](https://github.com/gmisail64/Kvell2D/archive/master.zip)
 
   
 
