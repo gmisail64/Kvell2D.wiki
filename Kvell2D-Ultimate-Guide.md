@@ -1,4 +1,6 @@
-Kvell2D has instances to all submodules, to eliminate the need to import or add every module. This means you only need one import, ```import kvell2D.Kvell2D;```
+This page will basically hold how to do everything in Kvell2D. 
+
+#Graphics
 
 In this section, we will learn the basics of adding graphics.
 
@@ -60,4 +62,16 @@ What exactly does this do? First, it initializes a variable called **graphic**. 
 add(graphic);
 ```
 Done. If we build our application, we should see our image! 
+
+# Text
+
+To add text, we need to first import kvell2D.Text.
+In our begin function, lets add two lines.
+
+```
+var text = new Text(0, 0, "hello", Assets.fonts.myfont);
+add(text);
+```
+
+The first 2 0's are the X and Y coordinates. The "hello" string is the text. The next argument is the font (myfont being the name of your font) As usual, add() renders the text.
 
