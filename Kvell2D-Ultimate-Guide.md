@@ -8,17 +8,17 @@ In this section, we will learn the basics of adding graphics.
 ```
 package;
 
-import kvell2D.Kvell2D;
+import kvell2D.Manager;
 import kvell2D.Game;
 
 class Main extends Game{
 
 	public static function main() {
-		Kvell2D.engine.start(new Main());
+		Manager.engine.start(new Main());
 	}
 	
 	public override function begin(){
-		Kvell2D.engine.setScene(new GameState());
+		Manager.engine.setScene(new GameState());
 	}
 
 }
